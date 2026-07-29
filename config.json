@@ -1,0 +1,7 @@
+{
+  "model_endpoint": "",
+  "model_name": "simple",
+  "knowledge_file": "knowledge.md",
+  "port": 5000,
+  "business_name": "体验店铺"
+}
